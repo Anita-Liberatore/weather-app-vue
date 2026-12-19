@@ -8,7 +8,6 @@ import DailyForecast from '@/components/weather/DailyForecast.vue'
 import HourlyForecast from '@/components/weather/HourlyForecast.vue'
 import { useWeather } from '@/composables/useWeather'
 import { useSavedLocation } from '@/composables/useSavedLocation'
-import { useDocumentTitle } from '@/composables/useDocumentTitle'
 
 const { location, locationLabel, setLocation } = useSavedLocation()
 const { status, forecast, load } = useWeather()
@@ -30,8 +29,6 @@ watch(location, loadLocation, { immediate: true })
 watch(forecast, (value) => {
   selectedDate.value = value?.days[0]?.date ?? null
 })
-
-useDocumentTitle(() => `${locationLabel.value} weather`)
 
 function onSelect(place) {
   searchOutcome.value = null

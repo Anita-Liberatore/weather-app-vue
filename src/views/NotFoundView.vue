@@ -1,8 +1,5 @@
 <script setup>
 import BaseButton from '@/components/ui/BaseButton.vue'
-import { useDocumentTitle } from '@/composables/useDocumentTitle'
-
-useDocumentTitle('Page not found')
 </script>
 
 <template>
