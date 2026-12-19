@@ -14,7 +14,8 @@ import AppHeader from '@/components/layout/AppHeader.vue'
   <footer class="attribution">
     Challenge by
     <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" rel="noopener">Frontend Mentor</a>.
-    Coded by <a href="#">Your Name Here</a>.
+    Coded by
+    <a href="https://github.com/Anita-Liberatore" target="_blank" rel="noopener">Anita Liberatore</a>.
   </footer>
 </template>
 
